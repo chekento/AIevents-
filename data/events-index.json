@@ -1,63 +1,40 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T16:32:28.964944Z",
-  "cursor": 43,
-  "provider_cursor": 208,
+  "generated_at": "2026-12-03T18:39:39.045608Z",
+  "cursor": 57,
+  "provider_cursor": 220,
   "providers_processed": [
-    "vespa",
-    "singlestore",
-    "neo4j",
-    "supabase",
-    "neon",
-    "planetscale",
-    "cockroach",
-    "scale-ai",
-    "labelbox",
-    "snorkel",
-    "superannotate",
-    "encord"
+    "human-signal",
+    "surge-ai",
+    "toloka",
+    "eleutherai",
+    "laion",
+    "allen-ai",
+    "mlcommons",
+    "lf-ai-data",
+    "pytorch",
+    "tensorflow",
+    "jax",
+    "onnx"
   ],
   "regions_processed": [
-    "Athens, Greece",
-    "Istanbul, Turkey",
-    "New York, NY, USA",
-    "Boston, MA, USA",
-    "Washington, DC, USA",
-    "Miami, FL, USA",
-    "Austin, TX, USA",
-    "Chicago, IL, USA",
-    "Seattle, WA, USA",
-    "San Francisco, CA, USA",
-    "Los Angeles, CA, USA",
-    "Toronto, Canada",
-    "Montreal, Canada",
-    "Vancouver, Canada"
+    "Mexico City, Mexico",
+    "São Paulo, Brazil",
+    "Buenos Aires, Argentina",
+    "Santiago, Chile",
+    "Bogotá, Colombia",
+    "Cape Town, South Africa",
+    "Johannesburg, South Africa",
+    "Nairobi, Kenya",
+    "Lagos, Nigeria",
+    "Dubai, United Arab Emirates",
+    "Tel Aviv, Israel",
+    "Bengaluru, India",
+    "Mumbai, India",
+    "Delhi, India"
   ],
-  "event_count": 30,
+  "event_count": 28,
   "events": [
-    {
-      "title": "MongoDB at AWS re:Invent 2026",
-      "start": "2026-11-30T00:00:00Z",
-      "end": "2026-12-03T00:00:00Z",
-      "venue": "",
-      "locality": "",
-      "description": "",
-      "organizer": "MongoDB",
-      "sourceName": "mongodb.com",
-      "sourceUrl": "https://www.mongodb.com/events/aws-reinvent",
-      "eventUrl": "https://www.mongodb.com/events/aws-reinvent",
-      "price": "",
-      "language": "",
-      "online": true,
-      "geo": null,
-      "confidence": 90,
-      "imageUrl": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/blt9fd9c13b749c8a4a/654cfe6f1d4362040ac4fd03/reinvent_2023.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-17T23:30:24.714249Z",
-      "key": "15afe3abc03a651851fdbb4f"
-    },
     {
       "title": "AWS re:Invent",
       "start": "2026-11-30T14:00:00Z",
@@ -80,58 +57,6 @@
       ],
       "indexedAt": "2026-10-03T16:57:12.568281Z",
       "key": "e2afb0dab16c3bd2e7287d9e"
-    },
-    {
-      "title": "Show & Tell",
-      "start": "2026-12-02T10:30:00Z",
-      "end": "2026-12-02T11:30:00Z",
-      "venue": "House of AI Hamburg",
-      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
-      "description": "",
-      "organizer": "",
-      "sourceName": "house-of-ai.org",
-      "sourceUrl": "https://house-of-ai.org/de/events/",
-      "eventUrl": "https://luma.com/utq0svsl",
-      "price": "",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.542888,
-        "lon": 10.000975
-      },
-      "confidence": 90,
-      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-06T06:41:12.369565Z",
-      "key": "2634e2d707dced45fcfaf159"
-    },
-    {
-      "title": "Community Lunch",
-      "start": "2026-12-02T11:30:00Z",
-      "end": "2026-12-02T12:30:00Z",
-      "venue": "House of AI Hamburg",
-      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
-      "description": "",
-      "organizer": "",
-      "sourceName": "house-of-ai.org",
-      "sourceUrl": "https://house-of-ai.org/de/events/",
-      "eventUrl": "https://luma.com/4qzs6a0d",
-      "price": "",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.542888,
-        "lon": 10.000975
-      },
-      "confidence": 90,
-      "imageUrl": "https://images.unsplash.com/photo-1576867757603-05b134ebc379?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzfHxsdW5jaHxlbnwwfHx8fDE3ODIyMDQwOTN8Mg&ixlib=rb-4.1.0&q=80&w=1080",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-06T06:41:12.369644Z",
-      "key": "7cd924f7adc1504ffb8adbed"
     },
     {
       "title": "AI Builders Hamburg - Dec 3",
@@ -282,6 +207,32 @@
       ],
       "indexedAt": "2026-11-13T01:04:43.747844Z",
       "key": "b4697d676c4676dd2e0e0d6d"
+    },
+    {
+      "title": "LangChain Dinner Series: The New Playbook for Sales in the Age of AI",
+      "start": "2026-12-09T01:30:00Z",
+      "end": "2026-12-09T04:00:00Z",
+      "venue": "54 Mint Cucina Romana",
+      "locality": "54 Mint Cucina Romana, 54 Mint Cucina Romana, San Francisco, California, US",
+      "description": "",
+      "organizer": "LangChain Events, Matt Holt",
+      "sourceName": "luma.com",
+      "sourceUrl": "https://luma.com/langchain",
+      "eventUrl": "https://luma.com/langchain-5v6c",
+      "price": "Free",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 37.7825956,
+        "lon": -122.4079406
+      },
+      "confidence": 100,
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/js/6f8b7ef9-b51d-42f8-8466-80061595b8e7.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-03T18:08:43.566165Z",
+      "key": "889cd8e5dfd9a1b44ba5acc4"
     },
     {
       "title": "LangChain Presents: Engineering Persistent Agents",
