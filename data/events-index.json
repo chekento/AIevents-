@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T18:39:39.045608Z",
-  "cursor": 57,
-  "provider_cursor": 220,
+  "generated_at": "2026-12-04T21:17:58.785855Z",
+  "cursor": 71,
+  "provider_cursor": 232,
   "providers_processed": [
-    "human-signal",
-    "surge-ai",
-    "toloka",
-    "eleutherai",
-    "laion",
-    "allen-ai",
-    "mlcommons",
-    "lf-ai-data",
-    "pytorch",
-    "tensorflow",
-    "jax",
-    "onnx"
+    "openmmlab",
+    "datatalksclub",
+    "ai-tinkerers",
+    "global-ai-community",
+    "women-in-ai",
+    "deeplearning-ai",
+    "fastai",
+    "fullstackdeeplearning",
+    "ai-engineer",
+    "genai-collective",
+    "mlops-world",
+    "ai-summit"
   ],
   "regions_processed": [
-    "Mexico City, Mexico",
-    "São Paulo, Brazil",
-    "Buenos Aires, Argentina",
-    "Santiago, Chile",
-    "Bogotá, Colombia",
-    "Cape Town, South Africa",
-    "Johannesburg, South Africa",
-    "Nairobi, Kenya",
-    "Lagos, Nigeria",
-    "Dubai, United Arab Emirates",
-    "Tel Aviv, Israel",
-    "Bengaluru, India",
-    "Mumbai, India",
-    "Delhi, India"
+    "Singapore",
+    "Kuala Lumpur, Malaysia",
+    "Bangkok, Thailand",
+    "Jakarta, Indonesia",
+    "Hong Kong",
+    "Taipei, Taiwan",
+    "Seoul, South Korea",
+    "Tokyo, Japan",
+    "Osaka, Japan",
+    "Beijing, China",
+    "Shanghai, China",
+    "Shenzhen, China",
+    "Sydney, Australia",
+    "Melbourne, Australia"
   ],
-  "event_count": 28,
+  "event_count": 26,
   "events": [
     {
       "title": "AWS re:Invent",
@@ -57,32 +57,6 @@
       ],
       "indexedAt": "2026-10-03T16:57:12.568281Z",
       "key": "e2afb0dab16c3bd2e7287d9e"
-    },
-    {
-      "title": "AI Builders Hamburg - Dec 3",
-      "start": "2026-12-03T17:30:00Z",
-      "end": "2026-12-03T21:00:00Z",
-      "venue": "House of AI Hamburg",
-      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
-      "description": "",
-      "organizer": "",
-      "sourceName": "house-of-ai.org",
-      "sourceUrl": "https://house-of-ai.org/de/events/",
-      "eventUrl": "https://luma.com/hamburg-dec3",
-      "price": "",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.542888,
-        "lon": 10.000975
-      },
-      "confidence": 90,
-      "imageUrl": "https://images.lumacdn.com/api-uploads/pj/29f71359-3a3a-46f6-89c3-1f450144c159.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-06T06:41:12.369724Z",
-      "key": "072f6a09d6e55bed9a7968ff"
     },
     {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
@@ -109,55 +83,6 @@
       ],
       "indexedAt": "2026-11-15T06:27:07.638311Z",
       "key": "b6803411d400005945b5add3"
-    },
-    {
-      "title": "From Rerum Novarum to Magnifica Humanitas: What Does It Mean for AI to Benefit Humanity?",
-      "start": "2026-12-04T15:45:00.586000Z",
-      "end": "2026-12-04T17:00:00.586000Z",
-      "venue": "Notre Dame campus",
-      "locality": "Notre Dame campus, Notre Dame campus, Notre Dame, Indiana, United States",
-      "description": "About the Talk:Join us on Notre Dame campus for this Forum talk!From the Industrial Revolution to the rise of artificial intelligence, technological change has raised enduring questions about human dignity, opportunity, and responsibility. Bringing together perspectives from OpenAI and Catholic thinkers, this conversation will explore what earlier periods of transformation can teach us about the choices we face today. Drawing on Rerum Novarum and Magnifica Humanitas, panelists will consider AI's potential to improve people's lives, the risks and limits that deserve attention, and what it would take to ensure its benefits are broadly shared.About the Speakers:James Hairston, Global Head of Innovation Policy, OpenAIJames Hairston leads global innovation policy at OpenAI, with responsibility for health, devices, and robotics. Before joining OpenAI, he spent a decade leading policy for virtual and augmented reality",
-      "organizer": "OpenAI Forum",
-      "sourceName": "forum.openai.com",
-      "sourceUrl": "https://forum.openai.com/public/events/from-rerum-novarum-to-magnifica-humanitas-what-does-it-mean-for-ai-to-benefit-humanity-n2lnl3tjic",
-      "eventUrl": "https://forum.openai.com/public/events/from-rerum-novarum-to-magnifica-humanitas-what-does-it-mean-for-ai-to-benefit-humanity-n2lnl3tjic",
-      "price": "Free",
-      "language": "",
-      "online": false,
-      "geo": null,
-      "confidence": 95,
-      "imageUrl": "https://cdn.gradual.com/images/https://d2xo500swnpgl1.cloudfront.net/uploads/openai/notre-dame-panel-card-ab0928f8-87bc-4c7d-8760-6ba000af8f94-1795301609631.jpeg?fit=scale-down&width=1200",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-22T06:44:51.348016Z",
-      "key": "f9360d0c97be79b8a4df0af9"
-    },
-    {
-      "title": "LangChain x hackers&wizards Hackathon: Building with Agent Harnesses (Hamburg)",
-      "start": "2026-12-04T16:00:00Z",
-      "end": "2026-12-04T20:00:00Z",
-      "venue": "Hamburg, Germany",
-      "locality": "Hamburg, Germany, Hamburg, Hamburg, DE",
-      "description": "This hackathon is about building with agent harnesses, hands-on, alongside the people building the tools. We're teaming up with hackers&wizards to host an evening of talks and hacking in Hamburg. You'll form small groups, build a deep agent from scratch, and demo it to a panel of judges by the end of the night. What you'll build The theme is agent harnesses — the scaffolding that turns a model into a system that can plan, use tools, and recover from its own mistakes. Steffen Hausmann will kick things off with two short talks: one on deep agents, and one on managed deep agents. Then you'll put it into practice. A few days before the event, we'll send out a prompt so you can come with an idea already in mind. Use the time before the hackathon to think through your approach — you'll want it once the clock starts. What to bring Your laptop and a group to hack with (we'll help you form one if you don't have one) Your own API keys for any models or tools you plan to use Questions for Steffen, and the hackers&wizards team — they'll be around all night We'll provide LangSmith credits to every attendee for the event, so you can trace and debug your agent as you build. 🏆 Prizes 1st place: $3",
-      "organizer": "LangChain Events, Amada Echeverria, Andreas Pabst, Benedikt Stemmildt, Sinan Ezer, Leo Friederich, Merlin O'Doherty",
-      "sourceName": "luma.com",
-      "sourceUrl": "https://luma.com/s77skh49",
-      "eventUrl": "https://luma.com/s77skh49",
-      "price": "Free",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.55586656566259,
-        "lon": 9.980791752135927
-      },
-      "confidence": 100,
-      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/8o/7ff89ac8-e719-4161-93f4-91276c456cb1.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-10-21T04:43:54.991555Z",
-      "key": "cde2f8ec13f6ed0ed26f5547"
     },
     {
       "title": "NeurIPS",
@@ -484,6 +409,29 @@
       ],
       "indexedAt": "2026-11-06T06:41:12.370148Z",
       "key": "3569ac5a082b6a722040aa75"
+    },
+    {
+      "title": "Release Recap: Efficient Benchmarking Is Just Feature Selection and Multiple Regression",
+      "start": "2026-12-17T15:00:00Z",
+      "end": "2026-12-17T16:00:00Z",
+      "venue": "online",
+      "locality": "online",
+      "description": "Release Recap: Efficient Benchmarking Is Just Feature Selection and Multiple Regression",
+      "organizer": "",
+      "sourceName": "cohere.com",
+      "sourceUrl": "https://cohere.com/events/release-recap-sam-bowyer",
+      "eventUrl": "https://cohere.com/events/release-recap-sam-bowyer",
+      "price": "",
+      "language": "",
+      "online": true,
+      "geo": null,
+      "confidence": 85,
+      "imageUrl": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/045034f3993bfa695ae89bf7ce9bb0e549fc683c-1920x1080.png?w=1920&q=80&fit=max&auto=format",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-04T20:47:51.667436Z",
+      "key": "78a73460fd1b3c4adf701e93"
     },
     {
       "title": "Happy Hour (X-Mas Edition)",
