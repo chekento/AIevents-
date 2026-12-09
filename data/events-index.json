@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T00:01:50.206542Z",
-  "cursor": 29,
-  "provider_cursor": 99,
+  "generated_at": "2026-12-09T11:46:43.616517Z",
+  "cursor": 43,
+  "provider_cursor": 111,
   "providers_processed": [
-    "anyscale",
-    "huggingface",
-    "modelscope",
-    "openrouter",
-    "litellm",
-    "vercel-ai",
-    "cloudflare-ai",
-    "github-models",
-    "azure-foundry",
-    "langchain",
-    "llamaindex",
-    "haystack"
+    "semantic-kernel",
+    "autogen",
+    "crewai",
+    "agno",
+    "pydantic-ai",
+    "dspy",
+    "guidance",
+    "outlines",
+    "instructor",
+    "guardrails-ai",
+    "nemo-guardrails",
+    "autogpt"
   ],
   "regions_processed": [
-    "Dublin, Ireland",
-    "Madrid, Spain",
-    "Barcelona, Spain",
-    "Lisbon, Portugal",
-    "Milan, Italy",
-    "Rome, Italy",
-    "Stockholm, Sweden",
-    "Copenhagen, Denmark",
-    "Helsinki, Finland",
-    "Oslo, Norway",
-    "Warsaw, Poland",
-    "Prague, Czech Republic",
-    "Tallinn, Estonia",
-    "Bucharest, Romania"
+    "Athens, Greece",
+    "Istanbul, Turkey",
+    "New York, NY, USA",
+    "Boston, MA, USA",
+    "Washington, DC, USA",
+    "Miami, FL, USA",
+    "Austin, TX, USA",
+    "Chicago, IL, USA",
+    "Seattle, WA, USA",
+    "San Francisco, CA, USA",
+    "Los Angeles, CA, USA",
+    "Toronto, Canada",
+    "Montreal, Canada",
+    "Vancouver, Canada"
   ],
-  "event_count": 24,
+  "event_count": 20,
   "events": [
     {
       "title": "NeurIPS",
@@ -57,104 +57,6 @@
       ],
       "indexedAt": "2026-10-06T18:21:47.155003Z",
       "key": "473b5f65eecaeb5f4f0cc224"
-    },
-    {
-      "title": "LangChain Dinner Series: The New Playbook for Sales in the Age of AI",
-      "start": "2026-12-09T01:30:00Z",
-      "end": "2026-12-09T04:00:00Z",
-      "venue": "54 Mint Cucina Romana",
-      "locality": "54 Mint Cucina Romana, 54 Mint Cucina Romana, San Francisco, California, US",
-      "description": "",
-      "organizer": "LangChain Events, Matt Holt",
-      "sourceName": "luma.com",
-      "sourceUrl": "https://luma.com/langchain",
-      "eventUrl": "https://luma.com/langchain-5v6c",
-      "price": "Free",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 37.7825956,
-        "lon": -122.4079406
-      },
-      "confidence": 100,
-      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/js/6f8b7ef9-b51d-42f8-8466-80061595b8e7.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-12-03T18:08:43.566165Z",
-      "key": "889cd8e5dfd9a1b44ba5acc4"
-    },
-    {
-      "title": "LangChain Presents: Engineering Persistent Agents",
-      "start": "2026-12-09T02:00:00Z",
-      "end": "2026-12-09T05:00:00Z",
-      "venue": "Exploratorium",
-      "locality": "Exploratorium, Exploratorium, San Francisco, California, US",
-      "description": "",
-      "organizer": "LangChain Events, Candy Moreno-Garcia",
-      "sourceName": "luma.com",
-      "sourceUrl": "https://luma.com/langchain",
-      "eventUrl": "https://luma.com/213ppkvj",
-      "price": "Free",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 37.8016649,
-        "lon": -122.397348
-      },
-      "confidence": 100,
-      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/x5/cd1537ee-e279-42d0-83b1-3007e0d596c7.gif",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-26T13:52:37.388407Z",
-      "key": "06b0be6cd6d9094a32205d68"
-    },
-    {
-      "title": "Own Your Intelligence Exploratorium",
-      "start": "2026-12-09T02:00:00Z",
-      "end": "2026-12-09T05:00:00Z",
-      "venue": "Online Event",
-      "locality": "Online Event",
-      "description": "",
-      "organizer": "LangChain",
-      "sourceName": "luma.com",
-      "sourceUrl": "https://luma.com/langchain",
-      "eventUrl": "https://www.langchain.com/own-your-intelligence-exploratorium",
-      "price": "",
-      "language": "",
-      "online": true,
-      "geo": null,
-      "confidence": 90,
-      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1200,height=630/calendar-cover-images/xc/4938f117-c37a-48ac-ad0c-ccdc33e7f7e1.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-17T23:30:15.063704Z",
-      "key": "aa3b229799695e40da7bc80b"
-    },
-    {
-      "title": "Building & Governing Banking Agents with Managed Deep Agents & Arcade.dev",
-      "start": "2026-12-09T08:00:00Z",
-      "end": null,
-      "venue": "",
-      "locality": "",
-      "description": "Getting an agent to work in a demo is the easy part. Getting it through a security review is harder. In this virtual workshop, learn how to build a loan-processing agent and take it from first run to a governed, observable deployment.",
-      "organizer": "LangChain",
-      "sourceName": "langchain.com",
-      "sourceUrl": "https://langchain.com/events",
-      "eventUrl": "https://langchain.com/events",
-      "price": "",
-      "language": "",
-      "online": true,
-      "geo": null,
-      "confidence": 90,
-      "imageUrl": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69dec21b434f80e164c20e9d_events.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-10-28T05:40:12.531358Z",
-      "key": "f80885bc90c95b9a96643bc7"
     },
     {
       "title": "Community Lunch",
@@ -442,10 +344,10 @@
       "end": "2027-01-14T20:00:00Z",
       "venue": "Berlin, Germany",
       "locality": "Berlin, Germany, Berlin, Berlin, DE",
-      "description": "",
+      "description": "Join us for an evening in Berlin-Mitte with LangChain and Zed. 🎤 Talk 1: From Prompt Crafting to Prompt Engineering: Designing Robust Agents with Statistical Optimization with Jonas Triebel (LangChain) Decades ago, manufacturing already solved the same trial-and-error problem we face in agent engineering today. Learn how Taguchi's method finds agent configurations that stay consistent with only a handful of runs. 🎤 Talk 2: Shipping ACP for delta.dev with Ben Brandt (Zed) You should be able to choose which models you want to use for different tasks. Zed built the agent client protocol to help their users and others do just that. Hear what's different about ACP v2 and how they built it for Delta, a model-agnostic agent harness for developers who value performance, craftsmanship, and freedom. Agenda ⏰ 6:00 PM: Welcome + Refreshments 6:30 PM: Presentation with Jonas - From Prompt Crafting to Prompt Engineering: Designing Robust Agents with Statistical Optimization and Q&A 6:50 PM: Presentation with Ben - Shipping ACP for delta.dev and Q&A 7:30 PM: Bites, drinks, and mingling 9:00 PM: Goodbyes 🎤 Please note this event is fully in-person in Berlin and will not be live-streamed online. 📍 ",
       "organizer": "LangChain Events, Amada Echeverria",
       "sourceName": "luma.com",
-      "sourceUrl": "https://luma.com/langchain",
+      "sourceUrl": "https://luma.com/gs42178z",
       "eventUrl": "https://luma.com/gs42178z",
       "price": "Free",
       "language": "",
@@ -459,7 +361,7 @@
       "regions": [
         "Global"
       ],
-      "indexedAt": "2026-12-08T23:31:36.801980Z",
+      "indexedAt": "2026-12-09T11:15:53.885459Z",
       "key": "11782535ed57baf288b22c84"
     },
     {
