@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T11:46:43.616517Z",
-  "cursor": 43,
-  "provider_cursor": 111,
+  "generated_at": "2026-12-10T03:29:13.392966Z",
+  "cursor": 57,
+  "provider_cursor": 123,
   "providers_processed": [
-    "semantic-kernel",
-    "autogen",
-    "crewai",
-    "agno",
-    "pydantic-ai",
-    "dspy",
-    "guidance",
-    "outlines",
-    "instructor",
-    "guardrails-ai",
-    "nemo-guardrails",
-    "autogpt"
+    "composio",
+    "langgraph",
+    "mastra",
+    "dify",
+    "flowise",
+    "n8n",
+    "zapier-ai",
+    "make-ai",
+    "gumloop",
+    "dust",
+    "stack-ai",
+    "relevance-ai"
   ],
   "regions_processed": [
-    "Athens, Greece",
-    "Istanbul, Turkey",
-    "New York, NY, USA",
-    "Boston, MA, USA",
-    "Washington, DC, USA",
-    "Miami, FL, USA",
-    "Austin, TX, USA",
-    "Chicago, IL, USA",
-    "Seattle, WA, USA",
-    "San Francisco, CA, USA",
-    "Los Angeles, CA, USA",
-    "Toronto, Canada",
-    "Montreal, Canada",
-    "Vancouver, Canada"
+    "Mexico City, Mexico",
+    "São Paulo, Brazil",
+    "Buenos Aires, Argentina",
+    "Santiago, Chile",
+    "Bogotá, Colombia",
+    "Cape Town, South Africa",
+    "Johannesburg, South Africa",
+    "Nairobi, Kenya",
+    "Lagos, Nigeria",
+    "Dubai, United Arab Emirates",
+    "Tel Aviv, Israel",
+    "Bengaluru, India",
+    "Mumbai, India",
+    "Delhi, India"
   ],
-  "event_count": 20,
+  "event_count": 18,
   "events": [
     {
       "title": "NeurIPS",
@@ -57,58 +57,6 @@
       ],
       "indexedAt": "2026-10-06T18:21:47.155003Z",
       "key": "473b5f65eecaeb5f4f0cc224"
-    },
-    {
-      "title": "Community Lunch",
-      "start": "2026-12-09T11:30:00Z",
-      "end": "2026-12-09T12:30:00Z",
-      "venue": "House of AI Hamburg",
-      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
-      "description": "",
-      "organizer": "",
-      "sourceName": "house-of-ai.org",
-      "sourceUrl": "https://house-of-ai.org/de/events/",
-      "eventUrl": "https://luma.com/ci9e1u4o",
-      "price": "",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.542888,
-        "lon": 10.000975
-      },
-      "confidence": 90,
-      "imageUrl": "https://images.unsplash.com/photo-1576867757603-05b134ebc379?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzfHxsdW5jaHxlbnwwfHx8fDE3ODIyMDQwOTN8Mg&ixlib=rb-4.1.0&q=80&w=1080",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-06T06:41:12.369905Z",
-      "key": "b89e1696e8fa18c26e71c4b3"
-    },
-    {
-      "title": "Port of Entry: Building AI in Hamburg",
-      "start": "2026-12-09T17:00:00Z",
-      "end": "2026-12-09T20:00:00Z",
-      "venue": "House of AI Hamburg",
-      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
-      "description": "",
-      "organizer": "",
-      "sourceName": "house-of-ai.org",
-      "sourceUrl": "https://house-of-ai.org/de/events/",
-      "eventUrl": "https://luma.com/aination-if41",
-      "price": "",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.542888,
-        "lon": 10.000975
-      },
-      "confidence": 90,
-      "imageUrl": "https://images.lumacdn.com/uploads/4q/560813f5-bcf6-4d4e-b991-99eb5c871da1.png",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-21T01:31:33.421792Z",
-      "key": "66b1833773dc4d25c31c8e2a"
     },
     {
       "title": "12MIN.ME | HAMBURG | IGNITE #124",
