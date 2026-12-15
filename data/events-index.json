@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T13:56:05.330696Z",
-  "cursor": 127,
-  "provider_cursor": 183,
+  "generated_at": "2026-12-15T05:33:03.279968Z",
+  "cursor": 141,
+  "provider_cursor": 195,
   "providers_processed": [
-    "feast",
-    "tecton",
-    "hopsworks",
-    "seldon",
-    "kserve",
-    "determined",
-    "domino",
-    "datarobot",
-    "h2o",
-    "dataiku",
-    "databricks",
-    "snowflake"
+    "dbt",
+    "fivetran",
+    "confluent",
+    "mongodb",
+    "elastic",
+    "redis",
+    "clickhouse",
+    "pinecone",
+    "weaviate",
+    "qdrant",
+    "zilliz",
+    "chroma"
   ],
   "regions_processed": [
-    "Gurugram, India",
-    "Ho Chi Minh City, Vietnam",
-    "Hanoi, Vietnam",
-    "Manila, Philippines",
-    "Surabaya, Indonesia",
-    "Phnom Penh, Cambodia",
-    "Yangon, Myanmar",
-    "Macau",
-    "Guangzhou, China",
-    "Chengdu, China",
-    "Hangzhou, China",
-    "Nanjing, China",
-    "Wuhan, China",
-    "Fukuoka, Japan"
+    "Nagoya, Japan",
+    "Busan, South Korea",
+    "Perth, Australia",
+    "Brisbane, Australia",
+    "Adelaide, Australia",
+    "Wellington, New Zealand",
+    "Honolulu, HI, USA",
+    "San Diego, CA, USA",
+    "Denver, CO, USA",
+    "Portland, OR, USA",
+    "Atlanta, GA, USA",
+    "Dallas, TX, USA",
+    "Houston, TX, USA",
+    "Phoenix, AZ, USA"
   ],
-  "event_count": 25,
+  "event_count": 41,
   "events": [
     {
       "title": "Show & Tell",
@@ -137,6 +137,32 @@
       "key": "8df37ff6c8c9fc11fd580732"
     },
     {
+      "title": "OpenAI Forum community meetup in DFW",
+      "start": "2026-12-17T23:30:00Z",
+      "end": "2026-12-18T01:00:00Z",
+      "venue": "Dallas, TX",
+      "locality": "Dallas, TX, Dallas, Texas, US",
+      "description": "",
+      "organizer": "Naim Barnett, Naim Barnett",
+      "sourceName": "luma.com",
+      "sourceUrl": "https://luma.com/calendar/cal-H9UUZfQvJDXCzN8",
+      "eventUrl": "https://luma.com/625tvr80",
+      "price": "Free",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 32.881078384479515,
+        "lon": -96.77006208967434
+      },
+      "confidence": 100,
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/ta/215f1a15-3a0b-45fc-827f-eea961ae8b77.jpg",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:02:49.431623Z",
+      "key": "e612fb9cd89b84e6215d5aa1"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2026-12-18T15:00:00Z",
       "end": "2026-12-18T22:00:00Z",
@@ -163,6 +189,84 @@
       "key": "4f85f11657f403d4dce004e9"
     },
     {
+      "title": "OpenAI Forum Chicago",
+      "start": "2026-12-18T23:30:00Z",
+      "end": "2026-12-19T02:00:00Z",
+      "venue": "Chicago, IL",
+      "locality": "Chicago, IL, Chicago, Illinois, US",
+      "description": "",
+      "organizer": "Brian Cordero, Brian Cordero",
+      "sourceName": "luma.com",
+      "sourceUrl": "https://luma.com/calendar/cal-H9UUZfQvJDXCzN8",
+      "eventUrl": "https://luma.com/9j0blukj",
+      "price": "Free",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 41.881795478258326,
+        "lon": -87.62860675175352
+      },
+      "confidence": 100,
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xv/8072fe7a-6408-4567-8387-15807564164b.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:02:49.431866Z",
+      "key": "29bb3bb20757b0ef1eec6538"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-01-06T10:30:00Z",
+      "end": "2027-01-06T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/lfkioq6r",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.813045Z",
+      "key": "367685d1de7e2bb2fa0a7d54"
+    },
+    {
+      "title": "AI day-to-day - KI für Bau & Immobilien #2",
+      "start": "2027-01-07T17:00:00Z",
+      "end": "2027-01-07T20:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/xb4zl6dt",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.813347Z",
+      "key": "2e90f5544af2b7f1978c289f"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-01-08T15:00:00Z",
       "end": "2027-01-08T22:00:00Z",
@@ -187,6 +291,32 @@
       ],
       "indexedAt": "2026-11-15T06:27:07.639155Z",
       "key": "2de0d48677118e07edf97cf1"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-01-13T10:30:00Z",
+      "end": "2027-01-13T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/g4vhsjjl",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.813749Z",
+      "key": "8bdcf69fc94cdf3ffc763c30"
     },
     {
       "title": "Berlin LangChain Meetup with Zed",
@@ -241,6 +371,32 @@
       "key": "7e6ffe2b9c6440d76a698923"
     },
     {
+      "title": "Show & Tell",
+      "start": "2027-01-20T10:30:00Z",
+      "end": "2027-01-20T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/4xu72gmc",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.814126Z",
+      "key": "92eaf5662a419e52d2c7eb18"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-01-22T15:00:00Z",
       "end": "2027-01-22T22:00:00Z",
@@ -265,6 +421,32 @@
       ],
       "indexedAt": "2026-11-15T06:27:07.639322Z",
       "key": "a9cf6ac9339b6aac24f447b9"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-01-27T10:30:00Z",
+      "end": "2027-01-27T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/fw3kg4c2",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.814530Z",
+      "key": "d6eda70fc6f4dbfc761ff0b0"
     },
     {
       "title": "AI Mavericks #2 — Wo KI-Transformation ehrlich verhandelt wird (House of AI × etribes)",
@@ -316,6 +498,32 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.789157Z",
       "key": "9092388a1f66b2659f56f0ac"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-02-03T10:30:00Z",
+      "end": "2027-02-03T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/ersj1cjv",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.815094Z",
+      "key": "fd5618c947f1b310795be79e"
     },
     {
       "title": "Future of AI Dinner · Hamburg nach Davos",
@@ -370,6 +578,32 @@
       "key": "d0aaf66ab1999b46af41ce36"
     },
     {
+      "title": "Show & Tell",
+      "start": "2027-02-10T10:30:00Z",
+      "end": "2027-02-10T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/ep7sdffo",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.815497Z",
+      "key": "3bff139bb559d487936d0cee"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-02-12T15:00:00Z",
       "end": "2027-02-12T22:00:00Z",
@@ -396,6 +630,32 @@
       "key": "c4e6e05b0324cae7e1be2d7a"
     },
     {
+      "title": "Show & Tell",
+      "start": "2027-02-17T10:30:00Z",
+      "end": "2027-02-17T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/ihtxskm4",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.815873Z",
+      "key": "576d5590dcc1854db8a2e353"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-02-19T15:00:00Z",
       "end": "2027-02-19T22:00:00Z",
@@ -420,6 +680,32 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.789738Z",
       "key": "5e1a5d0fc1bd201f4b1ba803"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-02-24T10:30:00Z",
+      "end": "2027-02-24T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/pgpszhk4",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.816252Z",
+      "key": "bcdc331d06947f21fe7c9b31"
     },
     {
       "title": "Wunder Mobility Meetup: Station-Based Car Sharing That Pays",
@@ -474,6 +760,32 @@
       "key": "a04d41f365bf702a9c9f937c"
     },
     {
+      "title": "Show & Tell",
+      "start": "2027-03-03T10:30:00Z",
+      "end": "2027-03-03T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/dphdic6f",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.816828Z",
+      "key": "0fa14803920d34c1baaeb40e"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-03-05T15:00:00Z",
       "end": "2027-03-05T22:00:00Z",
@@ -498,6 +810,32 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.790289Z",
       "key": "1318ca89320f0b1bc03b3f11"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-03-10T10:30:00Z",
+      "end": "2027-03-10T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/467i1hlu",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.817200Z",
+      "key": "4f916dce6e4f64a30fa18874"
     },
     {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
@@ -526,6 +864,32 @@
       "key": "2243a4f00c22e5a4a658d77a"
     },
     {
+      "title": "Show & Tell",
+      "start": "2027-03-17T10:30:00Z",
+      "end": "2027-03-17T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/18xxoct0",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.817595Z",
+      "key": "8df8e9554daf164e984eafde"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-03-19T15:00:00Z",
       "end": "2027-03-19T22:00:00Z",
@@ -552,6 +916,32 @@
       "key": "84421558d38f044ae4f4bf94"
     },
     {
+      "title": "Show & Tell",
+      "start": "2027-03-24T10:30:00Z",
+      "end": "2027-03-24T11:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/u8palkbq",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.817967Z",
+      "key": "d82afe19181204a4676dd995"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-03-26T15:00:00Z",
       "end": "2027-03-26T22:00:00Z",
@@ -576,6 +966,32 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.790858Z",
       "key": "2ef8d7c41fb6ad48e53e50fb"
+    },
+    {
+      "title": "Show & Tell",
+      "start": "2027-03-31T09:30:00Z",
+      "end": "2027-03-31T10:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/meevn7pg",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMHx8d29ya3Nob3B8ZW58MHx8fHwxNzgyMjUxNjAyfDI&ixlib=rb-4.1.0&q=80&w=1080",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-15T05:03:09.818362Z",
+      "key": "531f34a82bfb14dccf69df75"
     },
     {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
