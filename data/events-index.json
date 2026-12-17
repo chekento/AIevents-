@@ -1,89 +1,40 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T15:34:32.793451Z",
-  "cursor": 43,
-  "provider_cursor": 14,
+  "generated_at": "2026-12-17T21:05:01.214820Z",
+  "cursor": 57,
+  "provider_cursor": 26,
   "providers_processed": [
-    "google-ai",
-    "google-cloud-ai",
-    "microsoft-ai",
-    "meta-ai",
-    "xai",
-    "mistral",
-    "cohere",
-    "ai21",
-    "aleph-alpha",
-    "aws-ai",
-    "nvidia-ai",
-    "ibm-watsonx"
+    "salesforce-ai",
+    "oracle-ai",
+    "sap-ai",
+    "baidu-ai",
+    "alibaba-qwen",
+    "tencent-hunyuan",
+    "bytedance-doubao",
+    "deepseek",
+    "zhipu",
+    "moonshot",
+    "minimax",
+    "zeroone"
   ],
   "regions_processed": [
-    "Athens, Greece",
-    "Istanbul, Turkey",
-    "New York, NY, USA",
-    "Boston, MA, USA",
-    "Washington, DC, USA",
-    "Miami, FL, USA",
-    "Austin, TX, USA",
-    "Chicago, IL, USA",
-    "Seattle, WA, USA",
-    "San Francisco, CA, USA",
-    "Los Angeles, CA, USA",
-    "Toronto, Canada",
-    "Montreal, Canada",
-    "Vancouver, Canada"
+    "Mexico City, Mexico",
+    "São Paulo, Brazil",
+    "Buenos Aires, Argentina",
+    "Santiago, Chile",
+    "Bogotá, Colombia",
+    "Cape Town, South Africa",
+    "Johannesburg, South Africa",
+    "Nairobi, Kenya",
+    "Lagos, Nigeria",
+    "Dubai, United Arab Emirates",
+    "Tel Aviv, Israel",
+    "Bengaluru, India",
+    "Mumbai, India",
+    "Delhi, India"
   ],
   "event_count": 53,
   "events": [
-    {
-      "title": "Release Recap: Efficient Benchmarking Is Just Feature Selection and Multiple Regression",
-      "start": "2026-12-17T15:00:00Z",
-      "end": "2026-12-17T16:00:00Z",
-      "venue": "online",
-      "locality": "online",
-      "description": "Release Recap: Efficient Benchmarking Is Just Feature Selection and Multiple Regression",
-      "organizer": "",
-      "sourceName": "cohere.com",
-      "sourceUrl": "https://cohere.com/events/release-recap-sam-bowyer",
-      "eventUrl": "https://cohere.com/events/release-recap-sam-bowyer",
-      "price": "",
-      "language": "",
-      "online": true,
-      "geo": null,
-      "confidence": 85,
-      "imageUrl": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/045034f3993bfa695ae89bf7ce9bb0e549fc683c-1920x1080.png?w=1920&q=80&fit=max&auto=format",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-12-04T20:47:51.667436Z",
-      "key": "78a73460fd1b3c4adf701e93"
-    },
-    {
-      "title": "Happy Hour (X-Mas Edition)",
-      "start": "2026-12-17T17:00:00Z",
-      "end": "2026-12-17T19:30:00Z",
-      "venue": "House of AI Hamburg",
-      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
-      "description": "",
-      "organizer": "",
-      "sourceName": "house-of-ai.org",
-      "sourceUrl": "https://house-of-ai.org/de/events/",
-      "eventUrl": "https://luma.com/kly3g2u2",
-      "price": "",
-      "language": "",
-      "online": false,
-      "geo": {
-        "lat": 53.542888,
-        "lon": 10.000975
-      },
-      "confidence": 90,
-      "imageUrl": "https://images.lumacdn.com/uploads/0u/4603b970-f7ee-46c9-9045-82ceeafc8004.jpg",
-      "regions": [
-        "Global"
-      ],
-      "indexedAt": "2026-11-06T06:41:12.370229Z",
-      "key": "8df37ff6c8c9fc11fd580732"
-    },
     {
       "title": "OpenAI Forum community meetup in DFW",
       "start": "2026-12-17T23:30:00Z",
@@ -319,6 +270,32 @@
       "key": "311f02a2b41d49ed37e02dda"
     },
     {
+      "title": "LangChain Chicago Meetup | Persistent Agents & Evals",
+      "start": "2027-01-14T00:00:00Z",
+      "end": "2027-01-14T02:00:00Z",
+      "venue": "The Old Post Office",
+      "locality": "The Old Post Office, The Old Post Office, Chicago, Illinois, US",
+      "description": "",
+      "organizer": "Chicago LangChain Meetup, Jordan Watkins, Amada Echeverria",
+      "sourceName": "luma.com",
+      "sourceUrl": "https://luma.com/langchain",
+      "eventUrl": "https://luma.com/nehur3nx",
+      "price": "Free",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 41.8766228,
+        "lon": -87.6383941
+      },
+      "confidence": 100,
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/aw/beb4406d-5b41-49f6-9ca0-0c049c26f5dd.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-17T20:33:44.386349Z",
+      "key": "156618b929eab760d50d7fb1"
+    },
+    {
       "title": "Berlin LangChain Meetup with Zed",
       "start": "2027-01-14T17:00:00Z",
       "end": "2027-01-14T20:00:00Z",
@@ -522,6 +499,29 @@
       ],
       "indexedAt": "2026-12-16T23:03:10.778741Z",
       "key": "9b05e2ac7755b87c417dcd1d"
+    },
+    {
+      "title": "ChatGPT para pequeños negocios - San Diego, CA",
+      "start": "2027-01-27T16:30:00.575000Z",
+      "end": "2027-01-27T20:00:00.575000Z",
+      "venue": "Bramble Bay",
+      "locality": "Bramble Bay, Bramble Bay, San Diego, California, US",
+      "description": "Las buenas ideas crecen juntas.OpenAI Academy, la California Governor's Office of the Small Business Advocate y la Cámara Regional de Comercio de San Diego te invitan a Small Business Sessions: California, un encuentro para explorar ChatGPT, intercambiar ideas y aprender junto a otras personas que dirigen pequeños negocios en tu comunidad.En este taller presencial en español, verás ejemplos de cómo ChatGPT puede apoyar el trabajo diario de tu negocio y probarás distintas maneras de usarlo en una tarea propia. Trae alguna duda o algo en lo que estés trabajando: como redactar un mensaje, organizar información o desarrollar una idea.Qué haremos• Ver ejemplos de uso de ChatGPT para tareas cotidianas de un negocio.\n• Probar distintas maneras de abordar una tarea o una idea propia.\n• Hacer preguntas, compartir experiencias y aprender en comunidad.A qu",
+      "organizer": "OpenAI Academy",
+      "sourceName": "academy.openai.com",
+      "sourceUrl": "https://academy.openai.com/public/clubs/small-business-ipf4m/events/chatgpt-para-pequenos-negocios-san-diego-ca-4i3qfdo0qq",
+      "eventUrl": "https://academy.openai.com/public/clubs/small-business-ipf4m/events/chatgpt-para-pequenos-negocios-san-diego-ca-4i3qfdo0qq",
+      "price": "Free",
+      "language": "",
+      "online": false,
+      "geo": null,
+      "confidence": 95,
+      "imageUrl": "https://cdn.gradual.com/images/https://d2xo500swnpgl1.cloudfront.net/uploads/oaiacademy/San-Diego-event-card-0840fcdb-0ea4-4434-9cec-78a920ac2047-1793227252006.jpeg?fit=scale-down&width=1200",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-17T20:34:08.255733Z",
+      "key": "31f30bc4aa5f7d8f1856a824"
     },
     {
       "title": "AI Mavericks #2 — Wo KI-Transformation ehrlich verhandelt wird (House of AI × etribes)",
