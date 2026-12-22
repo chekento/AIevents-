@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T18:24:11.847935Z",
-  "cursor": 57,
-  "provider_cursor": 170,
+  "generated_at": "2026-12-22T02:38:28.478783Z",
+  "cursor": 71,
+  "provider_cursor": 182,
   "providers_processed": [
-    "mlflow",
-    "comet",
-    "clearml",
-    "neptune",
-    "dvc",
-    "metaflow",
-    "flyte",
-    "zenml",
-    "kedro",
-    "ray",
-    "prefect",
-    "dagster"
+    "airflow",
+    "feast",
+    "tecton",
+    "hopsworks",
+    "seldon",
+    "kserve",
+    "determined",
+    "domino",
+    "datarobot",
+    "h2o",
+    "dataiku",
+    "databricks"
   ],
   "regions_processed": [
-    "Mexico City, Mexico",
-    "São Paulo, Brazil",
-    "Buenos Aires, Argentina",
-    "Santiago, Chile",
-    "Bogotá, Colombia",
-    "Cape Town, South Africa",
-    "Johannesburg, South Africa",
-    "Nairobi, Kenya",
-    "Lagos, Nigeria",
-    "Dubai, United Arab Emirates",
-    "Tel Aviv, Israel",
-    "Bengaluru, India",
-    "Mumbai, India",
-    "Delhi, India"
+    "Singapore",
+    "Kuala Lumpur, Malaysia",
+    "Bangkok, Thailand",
+    "Jakarta, Indonesia",
+    "Hong Kong",
+    "Taipei, Taiwan",
+    "Seoul, South Korea",
+    "Tokyo, Japan",
+    "Osaka, Japan",
+    "Beijing, China",
+    "Shanghai, China",
+    "Shenzhen, China",
+    "Sydney, Australia",
+    "Melbourne, Australia"
   ],
-  "event_count": 51,
+  "event_count": 65,
   "events": [
     {
       "title": "Show & Tell",
@@ -270,6 +270,32 @@
       "key": "7e6ffe2b9c6440d76a698923"
     },
     {
+      "title": "To be announced",
+      "start": "2027-01-18T17:00:00Z",
+      "end": "2027-01-18T21:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/vd0nsop7",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.606041Z",
+      "key": "daab83b0f3a137a9acaaad05"
+    },
+    {
       "title": "Show & Tell",
       "start": "2027-01-20T10:30:00Z",
       "end": "2027-01-20T11:30:00Z",
@@ -322,6 +348,58 @@
       "key": "edfeed7d1c1e4ad90c183a9a"
     },
     {
+      "title": "To be announced",
+      "start": "2027-01-20T17:00:00Z",
+      "end": "2027-01-20T19:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/p0swan2e",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.606318Z",
+      "key": "f2443a4e6fc621cf90692345"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-01-21T16:00:00Z",
+      "end": "2027-01-21T22:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/9h5na9kn",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.606470Z",
+      "key": "be4d6114fbd9626900a11ddd"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-01-22T15:00:00Z",
       "end": "2027-01-22T22:00:00Z",
@@ -346,6 +424,32 @@
       ],
       "indexedAt": "2026-11-15T06:27:07.639322Z",
       "key": "a9cf6ac9339b6aac24f447b9"
+    },
+    {
+      "title": "Private Event",
+      "start": "2027-01-25T13:30:00Z",
+      "end": "2027-01-25T20:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/79sz9jq3",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.606749Z",
+      "key": "b38ff5f70281341226e7e342"
     },
     {
       "title": "Show & Tell",
@@ -471,6 +575,58 @@
       "key": "aead90a6b887c658fe9af77c"
     },
     {
+      "title": "To be announced",
+      "start": "2027-01-28T16:00:00Z",
+      "end": "2027-01-28T20:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/mlfoi9li",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.607110Z",
+      "key": "e9531e8a1dbd18393c231b4e"
+    },
+    {
+      "title": "Private Event",
+      "start": "2027-01-29T07:30:00Z",
+      "end": "2027-01-29T15:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, House of AI Hamburg, Hamburg, Hamburg, DE",
+      "description": "This date is reserved for a private event at House of AI Hamburg. Registration is not open to the public.",
+      "organizer": "House of AI Hamburg, House of AI Hamburg",
+      "sourceName": "luma.com",
+      "sourceUrl": "https://luma.com/gq6acruk",
+      "eventUrl": "https://luma.com/gq6acruk",
+      "price": "Free",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.5429119,
+        "lon": 10.000962699999999
+      },
+      "confidence": 100,
+      "imageUrl": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/api-uploads/2i/933600f3-8982-46bf-a607-06812eda05f2.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:41.122287Z",
+      "key": "5103f3fc5cf283d9a5312dff"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-01-29T15:00:00Z",
       "end": "2027-01-29T22:00:00Z",
@@ -495,6 +651,32 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.789157Z",
       "key": "9092388a1f66b2659f56f0ac"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-02-01T17:00:00Z",
+      "end": "2027-02-01T22:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/knzvfm7g",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.607515Z",
+      "key": "b4404ed657fe908781457d9b"
     },
     {
       "title": "Show & Tell",
@@ -783,6 +965,32 @@
       "key": "5e1a5d0fc1bd201f4b1ba803"
     },
     {
+      "title": "To be announced",
+      "start": "2027-02-22T17:00:00Z",
+      "end": "2027-02-22T21:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/ndh7sadf",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.608418Z",
+      "key": "532854509766081b6792f912"
+    },
+    {
       "title": "Show & Tell",
       "start": "2027-02-24T10:30:00Z",
       "end": "2027-02-24T11:30:00Z",
@@ -937,6 +1145,32 @@
       ],
       "indexedAt": "2026-12-16T15:23:37.485844Z",
       "key": "24753237490844f971e67f2a"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-03-04T17:00:00Z",
+      "end": "2027-03-04T21:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/divvij08",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.609098Z",
+      "key": "7bf6e54ef4593d7529339d70"
     },
     {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
@@ -1173,6 +1407,32 @@
       "key": "29fdc0acb58668ff916d75e8"
     },
     {
+      "title": "KI und Gesellschaft #01: KI und Wahlen (House of AI × Jung von Matt)",
+      "start": "2027-03-24T17:00:00Z",
+      "end": "2027-03-24T21:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/23qhkpvi",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.609920Z",
+      "key": "9aa6728ec1002452499953d0"
+    },
+    {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
       "start": "2027-03-26T15:00:00Z",
       "end": "2027-03-26T22:00:00Z",
@@ -1301,6 +1561,110 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.791223Z",
       "key": "b557df8da013407672478a8f"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-04-13T13:30:00Z",
+      "end": "2027-04-13T15:30:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/if7zqjsh",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.610484Z",
+      "key": "4626a1b9062d252ccbee81fd"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-04-24T05:00:00Z",
+      "end": "2027-04-24T21:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/kwer347m",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.610648Z",
+      "key": "e538435ac3aecb279b53fa79"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-05-03T13:00:00Z",
+      "end": "2027-05-03T17:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/gsoh5o4h",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.610794Z",
+      "key": "4bad14647b70caed87704991"
+    },
+    {
+      "title": "To be announced",
+      "start": "2027-05-04T16:00:00Z",
+      "end": "2027-05-04T20:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/hin5v5ws",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-22T02:08:40.610937Z",
+      "key": "e02c431f2110b2f35e97f8fa"
     },
     {
       "title": "Wunder Mobility Meetup: Sharing as Part of Public Transport",
