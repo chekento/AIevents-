@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T06:55:00.382657Z",
-  "cursor": 15,
-  "provider_cursor": 181,
+  "generated_at": "2026-12-28T19:30:34.354536Z",
+  "cursor": 29,
+  "provider_cursor": 193,
   "providers_processed": [
-    "dagster",
-    "airflow",
-    "feast",
-    "tecton",
-    "hopsworks",
-    "seldon",
-    "kserve",
-    "determined",
-    "domino",
-    "datarobot",
-    "h2o",
-    "dataiku"
+    "databricks",
+    "snowflake",
+    "dbt",
+    "fivetran",
+    "confluent",
+    "mongodb",
+    "elastic",
+    "redis",
+    "clickhouse",
+    "pinecone",
+    "weaviate",
+    "qdrant"
   ],
   "regions_processed": [
-    "Kiel, Germany",
-    "Lübeck, Germany",
-    "Berlin, Germany",
-    "Munich, Germany",
-    "Frankfurt, Germany",
-    "Cologne, Germany",
-    "Düsseldorf, Germany",
-    "Stuttgart, Germany",
-    "Vienna, Austria",
-    "Zurich, Switzerland",
-    "Amsterdam, Netherlands",
-    "Brussels, Belgium",
-    "Paris, France",
-    "London, United Kingdom"
+    "Dublin, Ireland",
+    "Madrid, Spain",
+    "Barcelona, Spain",
+    "Lisbon, Portugal",
+    "Milan, Italy",
+    "Rome, Italy",
+    "Stockholm, Sweden",
+    "Copenhagen, Denmark",
+    "Helsinki, Finland",
+    "Oslo, Norway",
+    "Warsaw, Poland",
+    "Prague, Czech Republic",
+    "Tallinn, Estonia",
+    "Bucharest, Romania"
   ],
-  "event_count": 67,
+  "event_count": 69,
   "events": [
     {
       "title": "Show & Tell",
@@ -1329,6 +1329,32 @@
       "key": "2243a4f00c22e5a4a658d77a"
     },
     {
+      "title": "Grill me session with Sebastian Pollok (Visionaries)",
+      "start": "2027-03-17T10:00:00Z",
+      "end": "2027-03-17T11:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/qi5m8j7j",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-28T19:00:47.680943Z",
+      "key": "f032f34b527f1d188981d87b"
+    },
+    {
       "title": "Show & Tell",
       "start": "2027-03-17T10:30:00Z",
       "end": "2027-03-17T11:30:00Z",
@@ -1587,6 +1613,32 @@
       ],
       "indexedAt": "2026-12-13T00:05:32.791039Z",
       "key": "4e724352daec01576c203cc1"
+    },
+    {
+      "title": "Grill me session with Hendrik Brandis (Earlybird)",
+      "start": "2027-04-07T09:00:00Z",
+      "end": "2027-04-07T10:00:00Z",
+      "venue": "House of AI Hamburg",
+      "locality": "House of AI Hamburg, Hongkongstraße 2–4, 20457, Hamburg, Hamburg, DE",
+      "description": "",
+      "organizer": "",
+      "sourceName": "house-of-ai.org",
+      "sourceUrl": "https://house-of-ai.org/de/events/",
+      "eventUrl": "https://luma.com/rqh9secj",
+      "price": "",
+      "language": "",
+      "online": false,
+      "geo": {
+        "lat": 53.542888,
+        "lon": 10.000975
+      },
+      "confidence": 90,
+      "imageUrl": "https://www.house-of-ai.org/og-default.png",
+      "regions": [
+        "Global"
+      ],
+      "indexedAt": "2026-12-28T19:00:47.681662Z",
+      "key": "87e693798acfa7127b6ab922"
     },
     {
       "title": "build fridays hamburg - work on your startup alongside others (bring laptop)",
